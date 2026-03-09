@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Masuk — Server Kasir Premium</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+  </head>
+  <body>
+    <div class="login-body">
+      <!-- Left Panel -->
+      <div class="login-left-panel">
+        <div class="llp-logo">
+          <svg
+            width="32"
+            height="32"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="white"
+            stroke-width="2.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+            <line x1="8" y1="21" x2="16" y2="21"></line>
+            <line x1="12" y1="17" x2="12" y2="21"></line>
+          </svg>
+        </div>
+        <h1 class="llp-title">Retail POS<br />System</h1>
+        <p class="llp-desc">
+          Kelola penjualan, pantau stok, dan analisa pendapatan dengan mudah dan
+          cepat. Solusi modern untuk bisnis Anda.
+        </p>
+
+        <div class="llp-features">
+          <div class="llp-feature">
+            <div class="llp-feature-icon">🚀</div>
+            <div class="llp-feature-text">Transaksi super cepat</div>
+          </div>
+          <div class="llp-feature">
+            <div class="llp-feature-icon">📦</div>
+            <div class="llp-feature-text">Manajemen stok realtime</div>
+          </div>
+          <div class="llp-feature">
+            <div class="llp-feature-icon">📊</div>
+            <div class="llp-feature-text">Laporan penjualan detail</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Panel -->
+      <div class="login-right-panel">
+        <div class="login-container">
+          <div class="login-form-header">
+            <div class="login-form-eyebrow">Selamat Datang</div>
+            <h2 class="login-form-title">Masuk ke Akun</h2>
+            <p class="login-form-sub">
+              Silakan masukkan username dan password Anda
+            </p>
+          </div>
+
+          <form id="loginForm" class="login-form">
+            <div class="login-error" id="loginError" style="display: none">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <line x1="12" y1="8" x2="12" y2="12" />
+                <line x1="12" y1="16" x2="12.01" y2="16" />
+              </svg>
+              <span id="loginErrorText"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Username</label>
+              <div class="input-wrapper">
+                <svg
+                  class="input-icon"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                  <circle cx="12" cy="7" r="4" />
+                </svg>
+                <input
+                  type="text"
+                  id="username"
+                  class="form-input"
+                  placeholder="Masukkan username"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Password</label>
+              <div class="input-wrapper">
+                <svg
+                  class="input-icon"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                </svg>
+                <input
+                  type="password"
+                  id="password"
+                  class="form-input"
+                  placeholder="••••••••"
+                  required
+                />
+                <button
+                  type="button"
+                  id="togglePassword"
+                  class="toggle-password"
+                >
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                    <circle cx="12" cy="12" r="3" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <button type="submit" class="btn-login" id="btnLoginSubmit">
+              Masuk Sekarang
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+              >
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </button>
+          </form>
+
+          <div class="login-divider">
+            <span class="login-divider-text">ATAU COBA DEMO</span>
+          </div>
+
+          <div class="login-demo-info">
+            <div class="demo-title">Data Login Tersedia</div>
+            <div class="demo-accounts">
+              <div class="demo-account">
+                <span class="demo-role owner-badge">OWNER</span> admin /
+                admin123
+              </div>
+              <div class="demo-account">
+                <span class="demo-role kasir-badge">KASIR</span> kasir1 /
+                kasir123
+              </div>
+            </div>
+          </div>
+
+          <div class="login-footer">
+            &copy; 2026 POS System. All rights reserved.
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="{% static 'js/app.js' %}"></script>
+  </body>
+</html>
